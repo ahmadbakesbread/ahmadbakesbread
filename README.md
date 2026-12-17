@@ -5,6 +5,7 @@ current status:
 - `💻 data engineering @ avanade`
 - `🧵 building twill`
 - `🥋 bjj @ bigfootgrappling`
+- `🎮 playing dk bananza`
 
 interests:
 - `📊 data`
