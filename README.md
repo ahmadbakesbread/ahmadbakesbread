@@ -2,9 +2,14 @@
 
 
 current status:
-- `🧠💻 data engineering @ avanade`
-- `📚🥋 watching jason rau's split squat passing instructional`
-- `😴🛌 trying to train twice daily lol.`
+- `💻 data engineering @ avanade`
+- `🧵 building twill`
+- `🥋 bjj @ bigfootgrappling`
+
+interests:
+- `📊 data`
+- `🤼 grappling`
+- `👖 americana fashion`
 
 <div align="center">
     
